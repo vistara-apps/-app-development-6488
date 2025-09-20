@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 210 30% 98%;
+    --text: 210 40% 15%;
+    --muted: 210 40% 50%;
+    --accent: 170 80% 45%;
+    --border: 210 40% 90%;
+    --primary: 210 90% 50%;
+    --surface: 210 30% 100%;
+  }
+  
+  body {
+    background-color: hsl(var(--bg));
+    color: hsl(var(--text));
+    font-family: system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-md hover:opacity-90 transition-opacity duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-border text-text px-4 py-2 rounded-md hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg shadow-card;
+  }
+  
+  .input {
+    @apply border border-border rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
